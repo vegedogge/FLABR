@@ -1,0 +1,13 @@
+name: flabr-crypten
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.7
+  - pip
+  - numpy>=1.24,<2.0
+  - scikit-learn>=1.3,<2.0
+  - pytorch
+  - cpuonly
+  - pip:
+      - crypten
